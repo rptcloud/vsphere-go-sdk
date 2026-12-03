@@ -56,7 +56,7 @@ The `archive-files.go` file contains functions related to file copy operations r
 ## Function Reference
 A reference outline of each function's behavior and any special notes can be found in the corresponding documents below.
 
-- [Common](https://github.com/raynaluzier/vsphere-go-sdk/blob/main/docs/common.md)
-- [Govmomi](https://github.com/raynaluzier/vsphere-go-sdk/blob/main/docs/govmomi.md)
-- [VM](https://github.com/raynaluzier/vsphere-go-sdk/blob/main/docs/vm.md)
-- [Tasks](https://github.com/raynaluzier/vsphere-go-sdk/blob/main/docs/tasks.md)
+- [Common](https://github.com/rptcloud/vsphere-go-sdk/blob/main/docs/common.md)
+- [Govmomi](https://github.com/rptcloud/vsphere-go-sdk/blob/main/docs/govmomi.md)
+- [VM](https://github.com/rptcloud/vsphere-go-sdk/blob/main/docs/vm.md)
+- [Tasks](https://github.com/rptcloud/vsphere-go-sdk/blob/main/docs/tasks.md)

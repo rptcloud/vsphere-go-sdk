@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/raynaluzier/vsphere-go-sdk/common"
-	"github.com/raynaluzier/vsphere-go-sdk/govmomi"
-	"github.com/raynaluzier/vsphere-go-sdk/vm"
+	"github.com/rptcloud/vsphere-go-sdk/common"
+	"github.com/rptcloud/vsphere-go-sdk/govmomi"
+	"github.com/rptcloud/vsphere-go-sdk/vm"
 )
 
 func GetResourceIds(vcUser, vcPass, vcServer, dcName, folderName, resPoolName, clusterName string) (string, string, error) {

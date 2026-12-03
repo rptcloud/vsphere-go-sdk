@@ -2,11 +2,11 @@ package main
 
 import (
 	"os"
-	_ "github.com/raynaluzier/vsphere-go-sdk/common"
-	_ "github.com/raynaluzier/vsphere-go-sdk/govmomi"
-	"github.com/raynaluzier/vsphere-go-sdk/util"
-	_ "github.com/raynaluzier/vsphere-go-sdk/vm"
-	_ "github.com/raynaluzier/vsphere-go-sdk/tasks"
+	_ "github.com/rptcloud/vsphere-go-sdk/common"
+	_ "github.com/rptcloud/vsphere-go-sdk/govmomi"
+	"github.com/rptcloud/vsphere-go-sdk/util"
+	_ "github.com/rptcloud/vsphere-go-sdk/vm"
+	_ "github.com/rptcloud/vsphere-go-sdk/tasks"
 	//"golang.org/x/crypto/ssh" // go get golang.org/x/crypto/ssh
 )
 

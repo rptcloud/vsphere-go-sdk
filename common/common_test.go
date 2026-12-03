@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/raynaluzier/vsphere-go-sdk/util"
+	"github.com/rptcloud/vsphere-go-sdk/util"
 )
 
 func TestInsecureSkipTLSVerificationRequiresExplicitTrue(t *testing.T) {

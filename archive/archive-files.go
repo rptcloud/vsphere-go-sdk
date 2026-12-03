@@ -8,7 +8,7 @@ import (
 	"strings"
 
 	"github.com/helloyi/go-sshclient"
-	"github.com/raynaluzier/vsphere-go-sdk/common"
+	"github.com/rptcloud/vsphere-go-sdk/common"
 )
 
 /*

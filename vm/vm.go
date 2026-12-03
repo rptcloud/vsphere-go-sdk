@@ -13,7 +13,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/raynaluzier/vsphere-go-sdk/common"
+	"github.com/rptcloud/vsphere-go-sdk/common"
 )
 
 func SetOvfFileList(sourcePath string) ([]string, error) {

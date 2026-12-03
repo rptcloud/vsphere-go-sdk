@@ -14,7 +14,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/raynaluzier/vsphere-go-sdk/util"
+	"github.com/rptcloud/vsphere-go-sdk/util"
 )
 
 var logLevel slog.Level
